@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Theater Play</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+
+        <div class="container">
+
+            <h1>Theater Play</h1>
+
+            <nav>
+
+                <a href="#features">Features</a>
+
+                <a href="#staff">Staff</a>
+
+                <a href="#contact">Contact</a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <section class="hero">
+
+        <div class="container">
+
+            <h2>Modern Theater Management</h2>
+
+            <p>
+                A simple digital landing page built for theater floor staff.
+                Easy to access, responsive and lightweight.
+            </p>
+
+            <button id="loadDataBtn" aria-label="Load Theater Data">
+
+                Load Information
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <section id="loadingSection">
+
+        <div id="loader" class="loader hidden">
+
+            Loading...
+
+        </div>
+
+    </section>
+
+
+    <section class="container">
+
+        <div id="emptyState" class="empty-box">
+
+            No data found.
+
+        </div>
+
+    </section>
+
+
+    <section id="features" class="container">
+
+        <h2>Why Choose Digital Records?</h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>Fast</h3>
+
+                <p>
+                    Quick access to theater information.
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Reliable</h3>
+
+                <p>
+                    Reduce paperwork and data loss.
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Accessible</h3>
+
+                <p>
+                    Works across desktop and mobile.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section id="staff" class="container">
+
+        <h2>Staff Contact Form</h2>
+
+        <form id="contactForm" novalidate>
+
+            <div class="form-group">
+
+                <label for="name">
+
+                    Full Name
+
+                </label>
+
+                <input type="text" id="name" aria-label="Full Name">
+
+                <small class="error-message"></small>
+
+            </div>
+
+            <div class="form-group">
+
+                <label for="email">
+
+                    Email
+
+                </label>
+
+                <input type="email" id="email" aria-label="Email">
+
+                <small class="error-message"></small>
+
+            </div>
+
+            <div class="form-group">
+
+                <label for="message">
+
+                    Message
+
+                </label>
+
+                <textarea id="message" rows="5" aria-label="Message"></textarea>
+
+                <small class="error-message"></small>
+
+            </div>
+
+            <button type="submit" aria-label="Submit Form">
+
+                Submit
+
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <footer>
+
+        <p>
+
+            © 2026 Theater Play
+
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
